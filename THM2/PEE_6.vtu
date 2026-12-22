@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" compressor="vtkZLibDataCompressor">
+<!--This file was created by meshio v5.3.5-->
+<UnstructuredGrid>
+<Piece NumberOfPoints="26" NumberOfCells="12">
+<Points>
+<DataArray type="Float64" Name="Points" NumberOfComponents="3" format="binary">
+AQAAAACAAABwAgAAnwEAAA==eJyb6tXhWHdglf3ZubKX7lzeas8ABUv/OAcufD7d/sb6oyxtT3bAxSdA1O8/D1G/HyY+B6J+/02Ierh4t/ZbWfO8FfZNbdeLs+q3wc253/mz/TTXMnv74EeX9aS3w8WlHn1oeTF9sf29xutL9yxDiPvVhH5xFV9oX5629u9GRYR79tkWb/MSnWtv+j93yo5uhPg6sUkzZ85caW9jur5tqjbC3kLXFaHddsvtV9tYP/E5jxDnddi8WffyEvsX2hWfmJIR9p5/YeFjHLnInnmOCE/AM4S48cLkjxuXzLdnqCrhvxGBsNc7Is30ZMMs++X3iuZ77UKI772lKGeet2I/l+VJUDjAw+eLzVRQOOx/bPcLFA5w8SD/JaBw2L8/9jkoHODi+za5g8Jhf9b19aBwgIs/7Pm+1Ut07n4ZjXJQOMDFt19QnDVz5sr9O7e3gsIBLv6hlwkUDvtnlaSCwgEufq8gFRQO+83qOkHhABdXfqPhaxy5aL9I9zPugGcI8Qcts0HhsP/M+3xQOMDFX2TFgsJh/4HyYlA4wMUB2LHfzw==
+</DataArray>
+</Points>
+<Cells>
+<DataArray type="Int64" Name="connectivity" format="binary">
+AQAAAACAAAAgAQAAQQAAAA==eJxdx7cRgDAAwECTM8Ym778oBaqk5k8h/NU46Bsc9S1O+g5nfY+LvsAVS4x46Dc89QkvfcZbv+Ojr/DFD8KoAbk=
+</DataArray>
+<DataArray type="Int64" Name="offsets" format="binary">
+AQAAAACAAABgAAAAKAAAAA==eJxjZoAANijNCaV5oDQ/lBaC0qJQWgJKS0NpOSitCKVVoDQAIoAA6w==
+</DataArray>
+<DataArray type="Int64" Name="types" format="binary">
+AQAAAACAAABgAAAADgAAAA==eJwTZYAAURrRADOQAP0=
+</DataArray>
+</Cells>
+<PointData>
+<DataArray type="UInt64" Name="bulk_node_ids" format="binary">
+AQAAAACAAADQAAAAPAAAAA==eJwtxckBQDAAADAvNmAx99FptW4zeUg+ybNf4dKVazdu3bn34NGTZy8OXh2dvHn34dOXbz9+/QHMJQyx
+</DataArray>
+</PointData>
+<CellData>
+<DataArray type="UInt64" Name="bulk_element_ids" format="binary">
+AQAAAACAAABgAAAAKwAAAA==eJxbzswABkFQ+jGUToTSuRCK4QCUvwpKB0DpZ1A6H0rfhNLroTQAb7YHYw==
+</DataArray>
+</CellData>
+</Piece>
+</UnstructuredGrid>
+</VTKFile>

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" compressor="vtkZLibDataCompressor">
+<!--This file was created by meshio v5.3.5-->
+<UnstructuredGrid>
+<Piece NumberOfPoints="10" NumberOfCells="4">
+<Points>
+<DataArray type="Float64" Name="Points" NumberOfComponents="3" format="binary">
+AQAAAACAAADwAAAAmgAAAA==eJyb4tXhWHdg1f5zc2Uv3bm81Z4BCvS1lNgtJNbtD4l18/y5dQtcfDpEvf0ZiPr9MHFdiHp7qHq4+Db1sJgfhWv2v3tr1S7niTD/5VE11hmzVu+fc6SAu68fIe7XdZe1y23tfq2TXy2mMiDEs1PsQebYH+hwApkDN599yT+WGbNW23+bUwsyBy7efQ5sjn3cRrA5cHEAZq5Pig==
+</DataArray>
+</Points>
+<Cells>
+<DataArray type="Int64" Name="connectivity" format="binary">
+AQAAAACAAABgAAAAIwAAAA==eJxjYIAAFijNisZnhNJsUJoJSrNDaQ40PjOU5oTSAAmYADk=
+</DataArray>
+<DataArray type="Int64" Name="offsets" format="binary">
+AQAAAACAAAAgAAAAEwAAAA==eJxjZoAANijNCaV5oDQAAgAAHw==
+</DataArray>
+<DataArray type="Int64" Name="types" format="binary">
+AQAAAACAAAAgAAAADgAAAA==eJwTZYAAURw0AAawAFU=
+</DataArray>
+</Cells>
+<PointData>
+<DataArray type="UInt64" Name="bulk_node_ids" format="binary">
+AQAAAACAAABQAAAAIwAAAA==eJzjZoAAHigtDaVloHQ1lK6B0rVQ+jWUfgOl30JpAHpABIc=
+</DataArray>
+</PointData>
+<CellData>
+<DataArray type="UInt64" Name="bulk_element_ids" format="binary">
+AQAAAACAAAAgAAAAFQAAAA==eJw7x8IABj+h9AUo/Q1KAwBHGAOe
+</DataArray>
+</CellData>
+</Piece>
+</UnstructuredGrid>
+</VTKFile>

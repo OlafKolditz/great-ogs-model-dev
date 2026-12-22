@@ -1,0 +1,5 @@
+out/
+*.pvd
+*_ts_*_t_*.vtu
+__pycache__/
+.ipynb_checkpoints/
