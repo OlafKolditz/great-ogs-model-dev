@@ -1,4 +1,5 @@
 out/
+out_notebook/
 *.pvd
 *_ts_*_t_*.vtu
 __pycache__/

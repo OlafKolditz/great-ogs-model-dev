@@ -19,6 +19,33 @@ ogs -o out THM1-GW-Sc1-T20.prj
 
 The single-process tests take less than 2 minutes. THM1 and THM2 took 68 to 83 minutes per case in our runs.
 
+## Notebooks
+
+Each folder except `KO` contains a Jupyter notebook next to the project files. It shows the scenario and the analytical or reference solution, builds the
+mesh and the OGS project files, runs OGS and reproduces the figure of the manuscript.
+
+| Notebook | Test | OGS run time (2 cores) |
+|---|---|---|
+| [`T1_heat_conduction.ipynb`](T1/T1_heat_conduction.ipynb) | T1 | 1 min |
+| [`T2_inlet_heat_source.ipynb`](T2/T2_inlet_heat_source.ipynb) | T2 | 1 min |
+| [`H1_radial_flow.ipynb`](H1/H1_radial_flow.ipynb) | H1 | 1 min |
+| [`M1_elastic_disc.ipynb`](M1/M1_elastic_disc.ipynb) | M1 | < 1 min |
+| [`TM1_thermal_stress.ipynb`](TM1/TM1_thermal_stress.ipynb) | TM1 | 9 min |
+| [`TH1_heat_transport.ipynb`](TH1/TH1_heat_transport.ipynb) | TH1 | 5 min |
+| [`HM1_undrained_loading.ipynb`](HM1/HM1_undrained_loading.ipynb) | HM1 | 15 min |
+| [`HM2_injection_under_load.ipynb`](HM2/HM2_injection_under_load.ipynb) | HM2 | 19 min |
+| [`THM1_thermal_pressurisation.ipynb`](THM1/THM1_thermal_pressurisation.ipynb) | THM1 | 45 min |
+| [`THM2_hot_cold_injection.ipynb`](THM2/THM2_hot_cold_injection.ipynb) | THM2 | 52 min |
+
+```
+pip install ogs==6.5.9 gmsh pyvista scipy pandas matplotlib jupyter
+jupyter lab
+```
+
+Clone the whole repository: the notebooks use the images in `figures` and compare their project files with those in the same folder. They write
+their meshes, project files and results to a subfolder `out_notebook`. The notebooks make their own mesh, so their results differ slightly from
+those of the project files in the repository.
+
 ## Specification (version 2)
 
 | Parameter | Scenario 1 (`Sc1`), radioactive waste | Scenario 2 (`Sc2`), geothermal |
